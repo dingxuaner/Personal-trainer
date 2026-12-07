@@ -1,0 +1,21 @@
+{
+  "person_confidence": 0.45,
+  "keypoint_confidence": 0.5,
+  "target_acquire_seconds": 0.5,
+  "target_match_max_gap_seconds": 1.0,
+  "target_max_pose_distance": 0.2,
+  "target_min_iou": 0.15,
+  "target_ambiguity_margin": 0.06,
+  "stand_knee_angle": 160.0,
+  "start_knee_angle": 145.0,
+  "target_knee_angle": 100.0,
+  "max_torso_lean": 50.0,
+  "stand_hold_seconds": 0.35,
+  "depth_hold_seconds": 0.15,
+  "lean_hold_seconds": 0.3,
+  "min_rep_seconds": 0.8,
+  "max_rep_seconds": 25.0,
+  "lost_pose_seconds": 0.6,
+  "side_width_ratio": 0.65,
+  "smoothing_time_seconds": 0.1
+}

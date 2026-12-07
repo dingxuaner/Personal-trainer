@@ -1,0 +1,18 @@
+[Unit]
+Description=S100 Shoulder Press Coach
+After=network.target
+StartLimitIntervalSec=60
+StartLimitBurst=3
+
+[Service]
+Type=simple
+User=sunrise
+WorkingDirectory=/home/s100_shoulder_coach
+ExecStart=/home/s100_shoulder_coach/start.sh
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=10
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

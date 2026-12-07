@@ -1,0 +1,24 @@
+{
+  "description": "Manually inspected public clips. Counts are visible complete cycles; source demonstrations are not professional medical ground truth. Initial/end incomplete cycles are excluded where stated. Used for regression/tuning, not an independent accuracy estimate.",
+  "cases": [
+    {"id":"press_front_upright","video":"press_front_upright","exercise":"shoulder_press","expected_count":3,"note":"3 complete bottom-top-bottom cycles after initial overhead partial; source rotated 90 degrees clockwise for upright gravity."},
+    {"id":"press_halfbody","video":"press_halfbody","exercise":"shoulder_press","expected_count":3,"note":"Derived waist crop of the same front source; correlated robustness case, not another independent subject."},
+    {"id":"press_back_upright","video":"press_back_upright","exercise":"shoulder_press","expected_count":3,"note":"3 visible cycles; first begins almost immediately and may be missed while acquiring the initial ready position. Back view is outside the preferred front-view setup."},
+    {"id":"squat_side","video":"squat_side","exercise":"squat","expected_count":4,"note":"Four complete standing-down-standing cycles; fifth squat at the end does not return to standing before the clip ends."},
+    {"id":"pushup_basic","video":"pushup_side","start":41.3,"end":47.5,"exercise":"pushup","expected_count":2,"note":"Side-view tutorial sequence, 2 complete top-bottom-top cycles. Form appears conventional; one low position has unstable inferred joints."},
+    {"id":"pushup_shallow","video":"pushup_side","start":132.0,"end":141.0,"exercise":"pushup","expected_count":0,"note":"Source explicitly marks limited-ROM attempts with red X. No confirmed straight-arm starting/return endpoints. Expected reject and give a setup/incomplete cue rather than count full reps."},
+    {"id":"situp_negative","video":"negative_situp","exercise":"none","expected_count":0,"note":"Unsupported sit-up exercise must not add squat/pushup/press reps."},
+    {"id":"walk_negative","video":"negative_walk","exercise":"none","expected_count":0,"note":"Unsupported walking must not add exercise reps."},
+    {"id":"curl_negative","video":"negative_curl_demo","exercise":"none","expected_count":0,"note":"Unsupported biceps curls, including lean/sway, must not add exercise reps."},
+    {"id":"plank_negative","video":"plank_form_demo","exercise":"none","expected_count":0,"note":"Static forearm plank with sag/pike demonstrations; must not count pushups. This app does not claim to grade plank form."}
+  ],
+  "out_of_scope_samples": [
+    {"video":"squat_correction_demo","reason":"Frontal squat tutorial; side-view depth grading is not reliable in this view."},
+    {"video":"squat_gym","reason":"Frontal barbell squat with gym occlusion; unsupported for side-view angle grading."},
+    {"video":"press_demo","reason":"Small animated Arnold-style press; YOLO elbow estimates poor. Retain as a failure case."},
+    {"video":"press_demo_zoom","reason":"Derived crop of the animation; still a pose-estimation failure case."},
+    {"video":"press_extra","reason":"Side-view plate raise with dark lighting and watermark, not a supported frontal dumbbell shoulder-press cycle."},
+    {"video":"press_front","reason":"Raw source is rotated sideways; normalize orientation before gravity-based analysis."},
+    {"video":"press_back","reason":"Raw source is rotated sideways; normalize orientation before gravity-based analysis."}
+  ]
+}

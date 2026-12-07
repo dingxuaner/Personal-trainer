@@ -1,0 +1,122 @@
+[
+  {
+    "id": "pushup_side",
+    "repo": "thillai-c/AI-Fitness-trainer",
+    "path": "Exercise_videos/push-up.mp4",
+    "source_url": "https://raw.githubusercontent.com/thillai-c/AI-Fitness-trainer/HEAD/Exercise_videos/push-up.mp4",
+    "git_blob_sha": "6bf6c80f633f01f2bf6c67539e50e0aea7f9437f",
+    "bytes": 13481644,
+    "sha256": "9f950e533e23662cd11b7e572a87659c4efb1538bc372a6cd563266bcd09c828",
+    "downloaded": true
+  },
+  {
+    "id": "squat_side",
+    "repo": "thillai-c/AI-Fitness-trainer",
+    "path": "Exercise_videos/squat.mp4",
+    "source_url": "https://raw.githubusercontent.com/thillai-c/AI-Fitness-trainer/HEAD/Exercise_videos/squat.mp4",
+    "git_blob_sha": "aa04fc3e661558d0c352071b7a40db6281ca2277",
+    "bytes": 12267078,
+    "sha256": "cb247e185e2a97588b9de651b4c088ee41fc81b5fe48f09c3536153dead2785f",
+    "downloaded": true
+  },
+  {
+    "id": "negative_situp",
+    "repo": "thillai-c/AI-Fitness-trainer",
+    "path": "Exercise_videos/sit-up.mp4",
+    "source_url": "https://raw.githubusercontent.com/thillai-c/AI-Fitness-trainer/HEAD/Exercise_videos/sit-up.mp4",
+    "git_blob_sha": "511478d881e6963de984228591e5019f617433d5",
+    "bytes": 4701492,
+    "sha256": "06bfce070f0dbf148a0f7394d66ac5bacca5ff760cab40f606340dcf9bc93e55",
+    "downloaded": true
+  },
+  {
+    "id": "negative_walk",
+    "repo": "thillai-c/AI-Fitness-trainer",
+    "path": "Exercise_videos/walk.mp4",
+    "source_url": "https://raw.githubusercontent.com/thillai-c/AI-Fitness-trainer/HEAD/Exercise_videos/walk.mp4",
+    "git_blob_sha": "3122a90c1fa05a7fc1cc41d167e80538f6b79e05",
+    "bytes": 3805352,
+    "sha256": "d8331c15b47846e09ef5f10260486eed14ceeb37761f72a8dba9ee2999a2f94f",
+    "downloaded": true
+  },
+  {
+    "id": "squat_correction_demo",
+    "repo": "NgoQuocBao1010/Exercise-Correction",
+    "path": "demo/squat_demo.mp4",
+    "source_url": "https://raw.githubusercontent.com/NgoQuocBao1010/Exercise-Correction/HEAD/demo/squat_demo.mp4",
+    "git_blob_sha": "b2aec8dcd9fddebda2565059fc2fd900c8313894",
+    "bytes": 15505642,
+    "sha256": "198f8bd57725bc36acc1e6902486b4749768136a7e31e1baf42fc17f75d38087",
+    "downloaded": true
+  },
+  {
+    "id": "plank_form_demo",
+    "repo": "NgoQuocBao1010/Exercise-Correction",
+    "path": "demo/plank_demo.mp4",
+    "source_url": "https://raw.githubusercontent.com/NgoQuocBao1010/Exercise-Correction/HEAD/demo/plank_demo.mp4",
+    "git_blob_sha": "2431fc45cbb0d1a73279cc93a2087a7522864e4f",
+    "bytes": 13131013,
+    "sha256": "3a713de5d8bd9df2586f86b77223127a4e0b1d6bd2242d2c53972032b437c392",
+    "downloaded": true
+  },
+  {
+    "id": "negative_curl_demo",
+    "repo": "NgoQuocBao1010/Exercise-Correction",
+    "path": "demo/bc_demo.mp4",
+    "source_url": "https://raw.githubusercontent.com/NgoQuocBao1010/Exercise-Correction/HEAD/demo/bc_demo.mp4",
+    "git_blob_sha": "512a3981105710a1a0304001dfe81790a941bafb",
+    "bytes": 18617960,
+    "sha256": "46977417cdf37b0567ca1a0394a2ebd980d9d537f2a3d5d1a2bc0281fa5a0ebd",
+    "downloaded": true
+  },
+  {
+    "id": "squat_gym",
+    "repo": "PSLeon24/AI_Exercise_Pose_Feedback",
+    "path": "resources/videos/squat_min.mp4",
+    "source_url": "https://raw.githubusercontent.com/PSLeon24/AI_Exercise_Pose_Feedback/HEAD/resources/videos/squat_min.mp4",
+    "git_blob_sha": "2811ef35aff5b0db7354b07031d8bb9600ece7f3",
+    "bytes": 1909187,
+    "sha256": "7561aa9c8efa04cfc95ef19da623d4ba8c8cc5711e4efd1eaa27f2f7aa296da0",
+    "downloaded": true
+  },
+  {
+    "id": "press_front",
+    "repo": "NewHorizons123/Shoulder-Press-Exercise-Analysis-using-OpenCV-and-MediaPipe",
+    "path": "Front.mp4",
+    "source_url": "https://raw.githubusercontent.com/NewHorizons123/Shoulder-Press-Exercise-Analysis-using-OpenCV-and-MediaPipe/HEAD/Front.mp4",
+    "git_blob_sha": "52db1e054948b4c9d3d355467e0e9114b85c6891",
+    "bytes": 2085208,
+    "sha256": "9e59345b9d9b27366865cd72eb9fc080f6abd91e50b8e72381084212c5360ae8",
+    "downloaded": true
+  },
+  {
+    "id": "press_back",
+    "repo": "NewHorizons123/Shoulder-Press-Exercise-Analysis-using-OpenCV-and-MediaPipe",
+    "path": "Back.mp4",
+    "source_url": "https://raw.githubusercontent.com/NewHorizons123/Shoulder-Press-Exercise-Analysis-using-OpenCV-and-MediaPipe/HEAD/Back.mp4",
+    "git_blob_sha": "33547bf9320a2b8111a05d811a55546a7846b1a1",
+    "bytes": 1828272,
+    "sha256": "2a65c595ed95f31e277a5a23cf6f3e512a4310b708f40e8eb8d6a363111c77da",
+    "downloaded": true
+  },
+  {
+    "id": "press_demo",
+    "repo": "NewHorizons123/Shoulder-Press-Exercise-Analysis-using-OpenCV-and-MediaPipe",
+    "path": "Shoulder_Press.mp4",
+    "source_url": "https://raw.githubusercontent.com/NewHorizons123/Shoulder-Press-Exercise-Analysis-using-OpenCV-and-MediaPipe/HEAD/Shoulder_Press.mp4",
+    "git_blob_sha": "fab0d12bbfc04df844fab0f67d411b02f041dfbd",
+    "bytes": 505236,
+    "sha256": "c20924d87de503501650fdbae5658f2d4acb6d16554b4396fbba4b1ba06ff73d",
+    "downloaded": true
+  },
+  {
+    "id": "press_extra",
+    "repo": "NewHorizons123/Shoulder-Press-Exercise-Analysis-using-OpenCV-and-MediaPipe",
+    "path": "vedio_14.mp4",
+    "source_url": "https://raw.githubusercontent.com/NewHorizons123/Shoulder-Press-Exercise-Analysis-using-OpenCV-and-MediaPipe/HEAD/vedio_14.mp4",
+    "git_blob_sha": "5772da2fa4123a0a6f099fe93c121f1b8ba48d17",
+    "bytes": 2391520,
+    "sha256": "851176298a455ae3268727dc0ad7c9ea292476d8690278b749e4f9d28bcc31f8",
+    "downloaded": true
+  }
+]

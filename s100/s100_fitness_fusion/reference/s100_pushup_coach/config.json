@@ -1,0 +1,15 @@
+{
+  "confidence": 0.5,
+  "top_deg": 160,
+  "start_deg": 145,
+  "bottom_deg": 100,
+  "max_hip_offset": 0.075,
+  "max_body_tilt_deg": 32,
+  "hold_s": 0.1,
+  "fault_hold_s": 0.15,
+  "smoothing_s": 0.07,
+  "lost_s": 0.45,
+  "min_rep_s": 0.65,
+  "max_rep_s": 8,
+  "timeout_s": 12
+}

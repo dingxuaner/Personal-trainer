@@ -1,0 +1,63 @@
+{
+  "repository": "https://github.com/spmallick/learnopencv",
+  "commit": "541a1fbd66422de38629e8b42f074fed327e245d",
+  "directory": "AI-Fitness-Trainer-Using-MediaPipe-Analyzing-Squats",
+  "method": "GitHub API source snapshot pinned to upstream commit; not a full git clone",
+  "files": [
+    {
+      "path": "AI-Fitness-Trainer-Using-MediaPipe-Analyzing-Squats/Dockerfile",
+      "git_blob_sha": "b7d22751735b3fde14555ef7c10b0ef58985fb0e",
+      "bytes": 365
+    },
+    {
+      "path": "AI-Fitness-Trainer-Using-MediaPipe-Analyzing-Squats/README.md",
+      "git_blob_sha": "ed0aedae15d3fc9808ff4caf60c68e6854c2b3e9",
+      "bytes": 1840
+    },
+    {
+      "path": "AI-Fitness-Trainer-Using-MediaPipe-Analyzing-Squats/__init__.py",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0
+    },
+    {
+      "path": "AI-Fitness-Trainer-Using-MediaPipe-Analyzing-Squats/process_frame.py",
+      "git_blob_sha": "e280fbdf116cb9b1cbe352a0ea70f5df76a46a83",
+      "bytes": 23393
+    },
+    {
+      "path": "AI-Fitness-Trainer-Using-MediaPipe-Analyzing-Squats/requirements.txt",
+      "git_blob_sha": "1e652b17f6d5c56993767106c0fc2d70fa983e3c",
+      "bytes": 66
+    },
+    {
+      "path": "AI-Fitness-Trainer-Using-MediaPipe-Analyzing-Squats/setup.sh",
+      "git_blob_sha": "4a42111f65c7cbbf06b055a5ff16ca3aeea3ac37",
+      "bytes": 148
+    },
+    {
+      "path": "AI-Fitness-Trainer-Using-MediaPipe-Analyzing-Squats/thresholds.py",
+      "git_blob_sha": "c02a6f706d5f9357b5527acf1fae4748b7e234ac",
+      "bytes": 1443
+    },
+    {
+      "path": "AI-Fitness-Trainer-Using-MediaPipe-Analyzing-Squats/utils.py",
+      "git_blob_sha": "d3e1436a023e6d436c81289f14a378c4e3eab064",
+      "bytes": 4881
+    },
+    {
+      "path": "AI-Fitness-Trainer-Using-MediaPipe-Analyzing-Squats/🏠️_Demo.py",
+      "git_blob_sha": "8000823e078aa0f6851cf03a4e393eb2f42e6f29",
+      "bytes": 186
+    },
+    {
+      "path": "AI-Fitness-Trainer-Using-MediaPipe-Analyzing-Squats/pages/1_📷️_Live_Stream.py",
+      "git_blob_sha": "0ca9b0a20a2fe5f5d06eb3ed58b426599ac1b9d4",
+      "bytes": 2372
+    },
+    {
+      "path": "AI-Fitness-Trainer-Using-MediaPipe-Analyzing-Squats/pages/2_ ⬆️_Upload_Video.py",
+      "git_blob_sha": "1bd81e451070d0015986d05dcd3bdcbe9077480b",
+      "bytes": 3362
+    }
+  ]
+}

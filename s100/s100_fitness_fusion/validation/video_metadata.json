@@ -1,0 +1,134 @@
+[
+  {
+    "id": "negative_situp",
+    "fps": 30.001777883133816,
+    "frames": 945,
+    "width": 1920,
+    "height": 1080,
+    "duration": 31.49813333333333,
+    "samples": 473,
+    "elapsed_seconds": 9.81,
+    "sample_fps": 15.000888941566908
+  },
+  {
+    "id": "plank_form_demo",
+    "fps": 30.000652188091046,
+    "frames": 460,
+    "width": 1920,
+    "height": 1080,
+    "duration": 15.333,
+    "samples": 230,
+    "elapsed_seconds": 4.83,
+    "sample_fps": 15.000326094045523
+  },
+  {
+    "id": "press_back",
+    "fps": 29.97305307247811,
+    "frames": 208,
+    "width": 640,
+    "height": 352,
+    "duration": 6.939566666666667,
+    "samples": 104,
+    "elapsed_seconds": 0.93,
+    "sample_fps": 14.986526536239055
+  },
+  {
+    "id": "press_demo",
+    "fps": 29.97002997002997,
+    "frames": 199,
+    "width": 580,
+    "height": 326,
+    "duration": 6.639966666666667,
+    "samples": 100,
+    "elapsed_seconds": 1.02,
+    "sample_fps": 14.985014985014985
+  },
+  {
+    "id": "press_extra",
+    "fps": 37.40085009538472,
+    "frames": 298,
+    "width": 720,
+    "height": 1600,
+    "duration": 7.967733333333333,
+    "samples": 149,
+    "elapsed_seconds": 2.29,
+    "sample_fps": 18.70042504769236
+  },
+  {
+    "id": "press_front",
+    "fps": 29.961639072986053,
+    "frames": 239,
+    "width": 640,
+    "height": 352,
+    "duration": 7.976866666666666,
+    "samples": 120,
+    "elapsed_seconds": 1.05,
+    "sample_fps": 14.980819536493026
+  },
+  {
+    "id": "pushup_side",
+    "fps": 29.97002997002997,
+    "frames": 6510,
+    "width": 1280,
+    "height": 720,
+    "duration": 217.217,
+    "samples": 3255,
+    "elapsed_seconds": 41.66,
+    "sample_fps": 14.985014985014985
+  },
+  {
+    "id": "squat_correction_demo",
+    "fps": 30.000583668942976,
+    "frames": 514,
+    "width": 1920,
+    "height": 1080,
+    "duration": 17.133,
+    "samples": 257,
+    "elapsed_seconds": 5.55,
+    "sample_fps": 15.000291834471488
+  },
+  {
+    "id": "squat_gym",
+    "fps": 24.0,
+    "frames": 373,
+    "width": 542,
+    "height": 720,
+    "duration": 15.541666666666666,
+    "samples": 187,
+    "elapsed_seconds": 1.99,
+    "sample_fps": 12.0
+  },
+  {
+    "id": "squat_side",
+    "fps": 30.023739701159055,
+    "frames": 559,
+    "width": 1920,
+    "height": 1080,
+    "duration": 18.6186,
+    "samples": 280,
+    "elapsed_seconds": 5.98,
+    "sample_fps": 15.011869850579528
+  },
+  {
+    "id": "negative_curl_demo",
+    "fps": 30.0,
+    "frames": 678,
+    "width": 1920,
+    "height": 1080,
+    "duration": 22.6,
+    "samples": 339,
+    "elapsed_seconds": 7.15,
+    "sample_fps": 15.0
+  },
+  {
+    "id": "negative_walk",
+    "fps": 30.024719805741704,
+    "frames": 549,
+    "width": 1920,
+    "height": 1080,
+    "duration": 18.284933333333335,
+    "samples": 275,
+    "elapsed_seconds": 5.74,
+    "sample_fps": 15.012359902870852
+  }
+]

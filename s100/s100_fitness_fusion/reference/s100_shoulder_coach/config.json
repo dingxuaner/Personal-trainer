@@ -1,0 +1,35 @@
+{
+  "camera": {"device": "/dev/video0", "width": 1280, "height": 720, "fps": 30, "jpeg_quality": 80},
+  "server": {"host": "0.0.0.0", "port": 8083},
+  "model": {
+    "sample_path": "/app/pydev_demo/04_pose_sample/01_ultralytics_yolo11_pose/ultralytics_yolo11_pose.py",
+    "model_path": "/opt/hobot/model/s100/basic/yolo11n_pose_nashe_640x640_nv12.hbm",
+    "score_threshold": 0.4,
+    "bpu_core": 0
+  },
+  "analysis": {
+    "keypoint_confidence": 0.5,
+    "bottom_min_deg": 60,
+    "bottom_max_deg": 115,
+    "top_min_deg": 145,
+    "top_hold_s": 0.05,
+    "top_wrist_raise_ratio": 0.25,
+    "top_elbow_raise_ratio": 0.0,
+    "min_rom_deg": 65,
+    "asymmetry_deg": 20,
+    "trunk_lean_deg": 12,
+    "smooth_tau_s": 0.10,
+    "setup_hold_s": 0.35,
+    "endpoint_hold_s": 0.12,
+    "warning_hold_s": 0.4,
+    "signal_gap_s": 0.5,
+    "lost_reset_s": 0.25,
+    "min_rep_s": 1.5,
+    "max_rep_s": 20,
+    "up_min_s": 0.6,
+    "up_max_s": 3.5,
+    "down_min_s": 0.8,
+    "down_max_s": 4.0,
+    "min_front_ratio": 0.45
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "sources": [
+    {
+      "source": "/home/sunrise/s100/s100_squat_coach/squat_analysis.py",
+      "destination": "engines/squat_analysis.py",
+      "sha256": "8bd3c408eb81a02539c9caf7bf901dad42b73dc769ecebec74bff76663c77794"
+    },
+    {
+      "source": "/home/sunrise/s100/s100_pushup_coach/pushup_analysis.py",
+      "destination": "engines/pushup_analysis.py",
+      "sha256": "af735c3b5cf68c2b7e43b8b5633422b638d0e177f946adedea789ca567fb499b"
+    },
+    {
+      "source": "/home/sunrise/s100/s100_shoulder_coach/shoulder_analysis.py",
+      "destination": "engines/shoulder_analysis.py",
+      "sha256": "a1bd3c4c5946f5837e57fda6899010e2c5aa7e423c9581af0bc783c8992701a9"
+    }
+  ],
+  "integration": "Independent copy of the three user supplied projects. Original folders unchanged.",
+  "fusion_adaptations": [
+    {
+      "file": "fusion_analysis.py",
+      "sha256": "1e4e4000854098e8d58920726c503b183a2b0203a147340f1e575c686e873189",
+      "change": "2026-12-06 video regression fixes; original user source directories unchanged"
+    },
+    {
+      "file": "engines/shoulder_analysis.py",
+      "sha256": "8f0d983504255ea9d7c52afc75a1b7077fee39673dd3945713371430fc7df616",
+      "change": "2026-12-06 video regression fixes; original user source directories unchanged"
+    },
+    {
+      "file": "engines/pushup_analysis.py",
+      "sha256": "3449f5b67cd398ef38095f324a72eeecf045e4baebc7fc3be35a05b76836f85c",
+      "change": "2026-12-06 video regression fixes; original user source directories unchanged"
+    },
+    {
+      "file": "engines/squat_analysis.py",
+      "sha256": "db1fe8d539c264023ba5ba3e8fb2f6fc6c645c25cdcaa7b6a8055fd4f2e5c471",
+      "change": "2026-12-06 video regression fixes; original user source directories unchanged"
+    }
+  ],
+  "validation": "validation/REPORT.md"
+}

@@ -1,0 +1,53 @@
+{
+  "ready": true,
+  "error": null,
+  "fps": 14.9,
+  "people": 2,
+  "width": 1280,
+  "height": 720,
+  "timing": {
+    "preprocess_ms": 0.92,
+    "inference_ms": 3.43,
+    "postprocess_ms": 2.33,
+    "total_ms": 6.68
+  },
+  "application": "s100_shoulder_coach",
+  "frame_age_s": 0.02,
+  "session_id": "20261205T132450Z_42db7de8",
+  "analysis": {
+    "active": false,
+    "phase": "setup",
+    "phase_text": "准备",
+    "count": 0,
+    "partial_count": 0,
+    "signal": "multiple_people",
+    "metrics": {},
+    "warnings": [],
+    "message": "请点击开始训练",
+    "last_rep": null,
+    "recent_reps": []
+  },
+  "rules": {
+    "keypoint_confidence": 0.5,
+    "bottom_min_deg": 60,
+    "bottom_max_deg": 115,
+    "top_min_deg": 155,
+    "min_rom_deg": 65,
+    "asymmetry_deg": 20,
+    "trunk_lean_deg": 12,
+    "smooth_tau_s": 0.1,
+    "setup_hold_s": 0.35,
+    "endpoint_hold_s": 0.12,
+    "warning_hold_s": 0.4,
+    "signal_gap_s": 0.5,
+    "lost_reset_s": 0.25,
+    "min_rep_s": 1.5,
+    "max_rep_s": 20,
+    "up_min_s": 0.6,
+    "up_max_s": 3.5,
+    "down_min_s": 0.8,
+    "down_max_s": 4.0,
+    "min_front_ratio": 0.45
+  },
+  "view": "front_2d"
+}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>推肩训练 · S100</title>
+<style>
+:root{color-scheme:dark;--bg:#101519;--panel:#192126;--border:#2d383f;--muted:#9eafb6;--accent:#bde991;--warn:#ffca7a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f0f3ed;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1440px;margin:auto;padding:28px 32px}header{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px}.eyebrow{font-size:11px;letter-spacing:2px;color:var(--accent)}h1{font-size:29px;font-weight:600;margin:4px 0}h2{font-size:15px;margin:0 0 12px;font-weight:500}.connection{color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(300px,1fr);gap:20px}.video{position:relative;border:1px solid var(--border);border-radius:14px;overflow:hidden;background:#070a0d;align-self:start}.video img{display:block;width:100%;min-height:240px;object-fit:contain}.video footer{padding:12px 16px;display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:12px}.panel{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:20px}.countrow{display:flex;align-items:flex-end;justify-content:space-between}.count{font-size:76px;line-height:1.15;letter-spacing:-3px;font-variant-numeric:tabular-nums}.unit{color:var(--muted);font-size:13px}.phase{color:var(--accent);padding-bottom:10px}.feedback{margin:20px 0 16px;padding:16px;background:#222e25;border-left:3px solid var(--accent);border-radius:6px;min-height:85px}.feedback.warn{background:#332c20;border-color:var(--warn);color:#ffdfaa}.feedback strong{display:block;font-size:14px;margin-bottom:4px}.feedback span{font-size:14px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px}.metric{border-top:1px solid var(--border);padding-top:10px;color:var(--muted);font-size:12px}.metric b{display:block;font-size:23px;font-weight:500;color:#f0f3ed;font-variant-numeric:tabular-nums}.controls{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}button,.button{font:inherit;border:1px solid var(--border);background:#253039;color:#f0f3ed;padding:10px 16px;border-radius:7px;cursor:pointer;text-decoration:none;font-size:13px;display:inline-block}button.primary{background:var(--accent);color:#172015;border-color:var(--accent)}button:disabled{opacity:.4;cursor:wait}button:hover,.button:hover{filter:brightness(1.1)}.hint{font-size:12px;color:var(--muted);margin-bottom:0}.below{margin-top:20px}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px;white-space:nowrap}th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--border)}th{font-weight:400;color:var(--muted)}td:last-child{white-space:normal;min-width:240px}.empty{color:var(--muted);padding:18px 0}.guide{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;color:var(--muted);font-size:13px;margin-top:20px}.guide b{color:#e5ece6;display:block;margin-bottom:5px}.footnote{margin:20px 0;color:var(--muted);font-size:12px}.error{color:var(--warn)}@media(max-width:900px){main{padding:20px 16px}.grid{grid-template-columns:1fr}.guide{grid-template-columns:1fr;gap:14px}header{align-items:flex-start}h1{font-size:24px}}
+</style>
+<main>
+<header><div><div class="eyebrow">MOVEMENT / SHOULDER PRESS</div><h1>推肩训练</h1></div><div class="connection" id="connection">正在连接摄像头…</div></header>
+<div class="grid">
+  <section class="video"><img id="video" src="/stream.mjpg" alt="推肩实时画面与人体骨架"><footer><span>正面机位 · 保持双手、双肩与髋部入镜</span><span id="video-info">等待画面</span></footer></section>
+  <section class="panel">
+    <h2>本组完成</h2><div class="countrow"><div><span class="count" id="count">0</span><span class="unit"> 次</span></div><div class="phase" id="phase">尚未开始</div></div>
+    <div class="feedback" id="feedback"><strong id="feedback-title">准备开始</strong><span id="message">正对摄像头，点击开始训练。</span></div>
+    <div class="metrics">
+      <div class="metric">左肘角度<b id="left">—</b></div><div class="metric">右肘角度<b id="right">—</b></div>
+      <div class="metric">左右角度差<b id="difference">—</b></div><div class="metric">上次推起 / 下放<b id="tempo">—</b></div>
+    </div>
+    <div class="controls"><button class="primary" id="toggle">开始训练</button><button id="reset">新一组</button><a class="button" href="/api/export">导出 CSV</a></div>
+    <p class="hint" id="partial">准备姿势：双肘弯曲，手腕在肩部附近或上方。推起后控制回到底部，完成一次。</p>
+  </section>
+</div>
+<section class="panel below"><h2>最近 10 次动作</h2><div id="empty" class="empty">完成第一下推肩后，这里会显示活动幅度、节奏和动作反馈。</div><div class="table-wrap"><table id="table" hidden><thead><tr><th>次数</th><th>活动幅度 左 / 右</th><th>推起 / 下放</th><th>反馈</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<div class="guide">
+ <div><b>01 / 站在画面中央</b>摄像头固定并保持水平。自动跟随置信度最高的人，只显示其骨架；关键点被遮挡或跟随目标明显切换时，重新准备。</div>
+ <div><b>02 / 平稳完成整个动作</b>双臂弯曲准备，向头顶推起，再控制回落。未到顶部就回落的动作会单独提示。</div>
+ <div><b>03 / 关注趋势与稳定性</b>比较左右幅度与节奏。页面反馈依据可调整的二维规则；躯干后仰和肩胛运动需要其他视角评估。</div>
+</div>
+<p class="footnote" id="rule-note">动作反馈为原型规则结果，阈值需根据动作类型、机位与个人舒适活动范围校准。</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);let current=null,busy=false,videoRetryAt=0;
+const signals={no_person:'没有检测到人，请进入画面',low_confidence:'跟随目标的手臂被遮挡，请让双肩、双肘和双腕清晰入镜',face_camera:'请正对摄像头，避免侧身',invalid_pose:'关键点不稳定，请调整距离和光线',press_position:'请回到推肩准备姿势'};
+function deg(x){return Number.isFinite(x)?x.toFixed(1)+'°':'—'}
+function render(s){current=s;const a=s.analysis,m=a.metrics,r=a.last_rep;const problem=!!s.error||!s.ready;
+ $('connection').textContent=problem?(s.error||'等待摄像头画面…'):'摄像头已连接 · '+s.fps.toFixed(1)+' FPS';$('connection').classList.toggle('error',problem);$('video').style.opacity=problem?'.35':'1';
+ $('video-info').textContent=s.ready?(s.tracked_people?'正在跟随 1 人 · 置信度 '+Math.round(s.target_score*100)+'%':'等待训练者'):'画面不可用';
+ $('count').textContent=a.count;$('phase').textContent=a.active?a.phase_text:'已暂停';
+ const signalText=signals[a.signal];const warnings=a.warnings||[];
+ $('feedback-title').textContent=problem?'检查摄像头':signalText?'调整位置':!a.active?'准备开始':warnings.length?'动作提示':a.phase_text;
+ $('message').textContent=problem?(s.error||'等待画面恢复'):signalText||warnings.join('；')||a.message;
+ $('feedback').classList.toggle('warn',problem||!!signalText||warnings.length>0);
+ $('left').textContent=deg(m.left_elbow_deg);$('right').textContent=deg(m.right_elbow_deg);$('difference').textContent=deg(m.difference_deg);
+ $('tempo').textContent=r?r.up_s.toFixed(1)+' / '+r.down_s.toFixed(1)+' s':'—';
+ $('toggle').textContent=a.active?'暂停训练':'开始训练';$('toggle').disabled=busy||problem;$('reset').disabled=busy;
+ $('partial').textContent='未达顶部回落：'+a.partial_count+' 次。'+(m.hips_visible===false?'髋部未完整入镜，暂不评估躯干倾斜。':'完成头顶推起并回到底部后计数。');
+ $('rule-note').textContent='当前原型规则：底部肘角 '+s.rules.bottom_min_deg+'–'+s.rules.bottom_max_deg+'°，顶部 ≥'+s.rules.top_min_deg+'°，持续左右差异 >'+s.rules.asymmetry_deg+'° 时提示。阈值需按机位与个人活动范围校准，分数不代表已验证的动作标准。';
+ const rows=a.recent_reps.slice().reverse();$('empty').hidden=rows.length>0;$('table').hidden=!rows.length;$('rows').replaceChildren();
+ rows.forEach(r=>{const tr=document.createElement('tr');[r.rep,r.left_rom_deg.toFixed(1)+'° / '+r.right_rom_deg.toFixed(1)+'°',r.up_s.toFixed(1)+' / '+r.down_s.toFixed(1)+' s',r.feedback.length?r.feedback.join('；'):'符合本次原型规则'].forEach(t=>{const td=document.createElement('td');td.textContent=t;tr.append(td)});$('rows').append(tr)});
+ if(s.ready&&$('video').naturalWidth===0&&Date.now()-videoRetryAt>3000){videoRetryAt=Date.now();$('video').src='/stream.mjpg?t='+Date.now()}
+}
+async function poll(){try{const res=await fetch('/api/status',{cache:'no-store',signal:AbortSignal.timeout(4000)});if(!res.ok)throw Error('连接失败');render(await res.json())}catch(e){$('connection').textContent='连接中断，请检查服务';$('connection').classList.add('error');$('toggle').disabled=true;$('reset').disabled=true;$('feedback-title').textContent='连接中断';$('message').textContent='训练状态尚未同步，请等待连接恢复。';$('feedback').classList.add('warn');$('video').style.opacity='.35';}finally{setTimeout(poll,600)}}
+async function action(name){if(busy)return;busy=true;$('toggle').disabled=true;$('reset').disabled=true;try{const res=await fetch('/api/session/'+name,{method:'POST',signal:AbortSignal.timeout(5000)});const s=await res.json();if(!res.ok)throw Error(s.error);busy=false;render(s)}catch(e){$('message').textContent=e.message}finally{busy=false;if(current){$('toggle').disabled=!current.ready;$('reset').disabled=false}}}
+$('toggle').onclick=()=>action(current?.analysis.active?'pause':'start');$('reset').onclick=()=>{if(current?.analysis.count&&!confirm('开始新一组？当前记录已保存在开发板上。'))return;action('reset')};$('video').onload=()=>{$('video').style.opacity='1'};poll();
+</script>
+</html>

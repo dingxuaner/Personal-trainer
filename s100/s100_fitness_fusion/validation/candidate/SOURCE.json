@@ -1,0 +1,27 @@
+{
+  "sources": [
+    {
+      "source": "/home/sunrise/s100/s100_squat_coach/squat_analysis.py",
+      "destination": "engines/squat_analysis.py",
+      "sha256": "8bd3c408eb81a02539c9caf7bf901dad42b73dc769ecebec74bff76663c77794"
+    },
+    {
+      "source": "/home/sunrise/s100/s100_pushup_coach/pushup_analysis.py",
+      "destination": "engines/pushup_analysis.py",
+      "sha256": "af735c3b5cf68c2b7e43b8b5633422b638d0e177f946adedea789ca567fb499b"
+    },
+    {
+      "source": "/home/sunrise/s100/s100_shoulder_coach/shoulder_analysis.py",
+      "destination": "engines/shoulder_analysis.py",
+      "sha256": "a1bd3c4c5946f5837e57fda6899010e2c5aa7e423c9581af0bc783c8992701a9"
+    }
+  ],
+  "integration": "Independent copy of the three user supplied projects. Original folders unchanged.",
+  "fusion_adaptations": [
+    {
+      "file": "engines/shoulder_analysis.py",
+      "change": "Configurable press preparation height gates; relaxed profile lives in config.json. Original user source is unchanged.",
+      "sha256": "16cc3d71ad0fac174b367441685555e64dc37e2630e7c4fce095251dd40d2332"
+    }
+  ]
+}

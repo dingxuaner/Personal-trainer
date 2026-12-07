@@ -1,0 +1,46 @@
+[
+  {
+    "id": "press_front_upright",
+    "source": "press_front",
+    "transform": "cw",
+    "width": 352,
+    "height": 640,
+    "fps": 29.961639072986053,
+    "frames": 239,
+    "duration": 7.976866666666666,
+    "samples": 120
+  },
+  {
+    "id": "press_back_upright",
+    "source": "press_back",
+    "transform": "cw",
+    "width": 352,
+    "height": 640,
+    "fps": 29.97305307247811,
+    "frames": 208,
+    "duration": 6.939566666666667,
+    "samples": 104
+  },
+  {
+    "id": "press_halfbody",
+    "source": "press_front",
+    "transform": "cw_crop",
+    "width": 352,
+    "height": 430,
+    "fps": 29.961639072986053,
+    "frames": 239,
+    "duration": 7.976866666666666,
+    "samples": 120
+  },
+  {
+    "id": "press_demo_zoom",
+    "source": "press_demo",
+    "transform": "zoom",
+    "width": 280,
+    "height": 326,
+    "fps": 29.97002997002997,
+    "frames": 199,
+    "duration": 6.639966666666667,
+    "samples": 100
+  }
+]

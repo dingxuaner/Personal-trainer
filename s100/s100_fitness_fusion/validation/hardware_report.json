@@ -1,0 +1,70 @@
+{
+  "logic_tests": {
+    "passed": 41,
+    "includes": [
+      "three exercise cycles with separate counts",
+      "rule feedback",
+      "highest confidence every frame",
+      "identity discontinuity cancels motion",
+      "keypoint loss",
+      "idle no count",
+      "source regression tests"
+    ]
+  },
+  "hardware_status": {
+    "exercise": "shoulder_press",
+    "exercise_name": "推肩",
+    "phase": "waiting",
+    "feedback": "请调整姿态，等待明确动作",
+    "recognition_reason": "当前姿态不明确；深蹲/俯卧撑请侧拍，推肩请正拍，关键点完整入镜",
+    "counts": {
+      "squat": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "pushup": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "shoulder_press": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      }
+    },
+    "history": [],
+    "target_confidence": 0.939,
+    "detections": 3,
+    "ignored_detections": 2,
+    "target_changes": 390,
+    "tracking": true,
+    "metrics": {},
+    "ready": true,
+    "error": null,
+    "fps": 14.9,
+    "width": 1280,
+    "height": 720,
+    "timing": {
+      "preprocess_ms": 1.0,
+      "inference_ms": 3.38,
+      "postprocess_ms": 2.06,
+      "total_ms": 6.44
+    },
+    "session_id": "20261205T143524Z_dc8fcb2a"
+  },
+  "verified": [
+    "HTTP page",
+    "MJPEG stream 3 JPEG frames",
+    "status and report API",
+    "both LAN IPs",
+    "browser screenshot visually inspected",
+    "original source SHA256 unchanged"
+  ],
+  "limitations": [
+    "Action sequence tests use synthetic poses; complete real exercise trials still required",
+    "Per-frame highest-confidence selection can switch people",
+    "Rules need correct side/front views and threshold calibration"
+  ]
+}

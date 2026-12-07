@@ -1,0 +1,16 @@
+[Unit]
+Description=S100 automatic RGB fitness fusion coach
+After=network.target
+
+[Service]
+Type=simple
+User=sunrise
+SupplementaryGroups=video
+WorkingDirectory=/home/sunrise/s100/s100_fitness_fusion
+ExecStart=/usr/bin/python3 -u /home/sunrise/s100/s100_fitness_fusion/app.py
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=10
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,1108 @@
+[
+  {
+    "id": "negative_situp",
+    "frames": 473,
+    "labels": {
+      "unknown": 211,
+      "pushup": 177,
+      "shoulder_press": 85
+    },
+    "raw_labels": {
+      "pushup": 206,
+      "unknown": 148,
+      "shoulder_press": 119
+    },
+    "counts": {
+      "squat": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "pushup": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "shoulder_press": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      }
+    },
+    "events": [],
+    "target_changes": 0,
+    "phases": {
+      "unknown:waiting": 211,
+      "pushup:setup": 177,
+      "shoulder_press:准备": 66,
+      "shoulder_press:底部就位": 19
+    }
+  },
+  {
+    "id": "plank_form_demo",
+    "frames": 230,
+    "labels": {
+      "unknown": 4,
+      "pushup": 226
+    },
+    "raw_labels": {
+      "pushup": 230
+    },
+    "counts": {
+      "squat": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "pushup": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "shoulder_press": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      }
+    },
+    "events": [],
+    "target_changes": 0,
+    "phases": {
+      "unknown:waiting": 4,
+      "pushup:setup": 226
+    }
+  },
+  {
+    "id": "press_back",
+    "frames": 104,
+    "labels": {
+      "unknown": 71,
+      "shoulder_press": 33
+    },
+    "raw_labels": {
+      "unknown": 50,
+      "shoulder_press": 54
+    },
+    "counts": {
+      "squat": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "pushup": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "shoulder_press": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      }
+    },
+    "events": [],
+    "target_changes": 0,
+    "phases": {
+      "unknown:waiting": 71,
+      "shoulder_press:准备": 33
+    }
+  },
+  {
+    "id": "press_back_upright",
+    "frames": 104,
+    "labels": {
+      "unknown": 6,
+      "shoulder_press": 98
+    },
+    "raw_labels": {
+      "shoulder_press": 102,
+      "unknown": 2
+    },
+    "counts": {
+      "squat": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "pushup": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "shoulder_press": {
+        "total": 2,
+        "passed": 0,
+        "adjust": 2
+      }
+    },
+    "events": [
+      {
+        "t": 3.871,
+        "result": {
+          "passed": false,
+          "reasons": [
+            "推起过快，尝试平稳发力"
+          ],
+          "details": {
+            "rep": 1,
+            "duration_s": 1.27,
+            "up_s": 0.2,
+            "down_s": 0.33,
+            "left_rom_deg": 80.1,
+            "right_rom_deg": 89.2,
+            "max_difference_deg": 12.8,
+            "issue_codes": [
+              "fast_up"
+            ],
+            "feedback": [
+              "推起过快，尝试平稳发力"
+            ],
+            "within_demo_rules": false
+          },
+          "exercise": "shoulder_press",
+          "exercise_name": "推肩",
+          "number": 1
+        }
+      },
+      {
+        "t": 5.94,
+        "result": {
+          "passed": false,
+          "reasons": [
+            "推起过快，尝试平稳发力"
+          ],
+          "details": {
+            "rep": 2,
+            "duration_s": 1.33,
+            "up_s": 0.2,
+            "down_s": 0.4,
+            "left_rom_deg": 78.8,
+            "right_rom_deg": 92.8,
+            "max_difference_deg": 18.5,
+            "issue_codes": [
+              "fast_up"
+            ],
+            "feedback": [
+              "推起过快，尝试平稳发力"
+            ],
+            "within_demo_rules": false
+          },
+          "exercise": "shoulder_press",
+          "exercise_name": "推肩",
+          "number": 2
+        }
+      }
+    ],
+    "target_changes": 0,
+    "phases": {
+      "unknown:waiting": 6,
+      "shoulder_press:准备": 21,
+      "shoulder_press:底部就位": 38,
+      "shoulder_press:正在推起": 6,
+      "shoulder_press:顶部到位": 22,
+      "shoulder_press:控制下放": 11
+    }
+  },
+  {
+    "id": "press_demo",
+    "frames": 100,
+    "labels": {
+      "unknown": 25,
+      "squat": 26,
+      "shoulder_press": 49
+    },
+    "raw_labels": {
+      "squat": 38,
+      "shoulder_press": 62
+    },
+    "counts": {
+      "squat": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "pushup": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "shoulder_press": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      }
+    },
+    "events": [],
+    "target_changes": 0,
+    "phases": {
+      "unknown:waiting": 25,
+      "squat:waiting": 26,
+      "shoulder_press:准备": 8,
+      "shoulder_press:底部就位": 15,
+      "shoulder_press:正在推起": 26
+    }
+  },
+  {
+    "id": "press_demo_zoom",
+    "frames": 100,
+    "labels": {
+      "unknown": 19,
+      "squat": 2,
+      "shoulder_press": 79
+    },
+    "raw_labels": {
+      "shoulder_press": 88,
+      "squat": 12
+    },
+    "counts": {
+      "squat": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "pushup": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "shoulder_press": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      }
+    },
+    "events": [],
+    "target_changes": 0,
+    "phases": {
+      "unknown:waiting": 19,
+      "squat:waiting": 2,
+      "shoulder_press:准备": 18,
+      "shoulder_press:底部就位": 45,
+      "shoulder_press:正在推起": 16
+    }
+  },
+  {
+    "id": "press_extra",
+    "frames": 149,
+    "labels": {
+      "unknown": 149
+    },
+    "raw_labels": {
+      "no_pose": 53,
+      "unknown": 56,
+      "squat": 36,
+      "shoulder_press": 4
+    },
+    "counts": {
+      "squat": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "pushup": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "shoulder_press": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      }
+    },
+    "events": [],
+    "target_changes": 0,
+    "phases": {
+      "unknown:waiting": 149
+    }
+  },
+  {
+    "id": "press_front",
+    "frames": 120,
+    "labels": {
+      "unknown": 94,
+      "shoulder_press": 26
+    },
+    "raw_labels": {
+      "shoulder_press": 46,
+      "unknown": 72,
+      "pushup": 2
+    },
+    "counts": {
+      "squat": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "pushup": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "shoulder_press": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      }
+    },
+    "events": [],
+    "target_changes": 0,
+    "phases": {
+      "unknown:waiting": 94,
+      "shoulder_press:准备": 26
+    }
+  },
+  {
+    "id": "press_front_upright",
+    "frames": 120,
+    "labels": {
+      "unknown": 10,
+      "shoulder_press": 110
+    },
+    "raw_labels": {
+      "shoulder_press": 114,
+      "unknown": 6
+    },
+    "counts": {
+      "squat": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "pushup": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "shoulder_press": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      }
+    },
+    "events": [],
+    "target_changes": 0,
+    "phases": {
+      "unknown:waiting": 10,
+      "shoulder_press:准备": 10,
+      "shoulder_press:底部就位": 61,
+      "shoulder_press:正在推起": 20,
+      "shoulder_press:顶部到位": 12,
+      "shoulder_press:控制下放": 7
+    }
+  },
+  {
+    "id": "press_halfbody",
+    "frames": 120,
+    "labels": {
+      "unknown": 7,
+      "shoulder_press": 113
+    },
+    "raw_labels": {
+      "shoulder_press": 117,
+      "unknown": 3
+    },
+    "counts": {
+      "squat": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "pushup": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "shoulder_press": {
+        "total": 3,
+        "passed": 0,
+        "adjust": 3
+      }
+    },
+    "events": [
+      {
+        "t": 3.072,
+        "result": {
+          "passed": false,
+          "reasons": [
+            "推起过快，尝试平稳发力"
+          ],
+          "details": {
+            "rep": 1,
+            "duration_s": 1.07,
+            "up_s": 0.2,
+            "down_s": 0.27,
+            "left_rom_deg": 111.1,
+            "right_rom_deg": 86.4,
+            "max_difference_deg": 23.8,
+            "issue_codes": [
+              "fast_up"
+            ],
+            "feedback": [
+              "推起过快，尝试平稳发力"
+            ],
+            "within_demo_rules": false
+          },
+          "exercise": "shoulder_press",
+          "exercise_name": "推肩",
+          "number": 1
+        }
+      },
+      {
+        "t": 5.074,
+        "result": {
+          "passed": false,
+          "reasons": [
+            "推起过快，尝试平稳发力"
+          ],
+          "details": {
+            "rep": 2,
+            "duration_s": 1.07,
+            "up_s": 0.2,
+            "down_s": 0.27,
+            "left_rom_deg": 114.5,
+            "right_rom_deg": 95.2,
+            "max_difference_deg": 22.6,
+            "issue_codes": [
+              "fast_up"
+            ],
+            "feedback": [
+              "推起过快，尝试平稳发力"
+            ],
+            "within_demo_rules": false
+          },
+          "exercise": "shoulder_press",
+          "exercise_name": "推肩",
+          "number": 2
+        }
+      },
+      {
+        "t": 6.876,
+        "result": {
+          "passed": false,
+          "reasons": [
+            "推起过快，尝试平稳发力"
+          ],
+          "details": {
+            "rep": 3,
+            "duration_s": 1.0,
+            "up_s": 0.2,
+            "down_s": 0.27,
+            "left_rom_deg": 103.2,
+            "right_rom_deg": 71.1,
+            "max_difference_deg": 21.4,
+            "issue_codes": [
+              "fast_up"
+            ],
+            "feedback": [
+              "推起过快，尝试平稳发力"
+            ],
+            "within_demo_rules": false
+          },
+          "exercise": "shoulder_press",
+          "exercise_name": "推肩",
+          "number": 3
+        }
+      }
+    ],
+    "target_changes": 0,
+    "phases": {
+      "unknown:waiting": 7,
+      "shoulder_press:准备": 13,
+      "shoulder_press:底部就位": 53,
+      "shoulder_press:正在推起": 9,
+      "shoulder_press:顶部到位": 26,
+      "shoulder_press:控制下放": 12
+    }
+  },
+  {
+    "id": "pushup_side",
+    "frames": 3255,
+    "labels": {
+      "unknown": 1341,
+      "pushup": 1884,
+      "shoulder_press": 30
+    },
+    "raw_labels": {
+      "no_pose": 234,
+      "unknown": 971,
+      "pushup": 1981,
+      "shoulder_press": 68,
+      "squat": 1
+    },
+    "counts": {
+      "squat": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "pushup": {
+        "total": 18,
+        "passed": 5,
+        "adjust": 13
+      },
+      "shoulder_press": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      }
+    },
+    "events": [
+      {
+        "t": 2.937,
+        "result": {
+          "passed": false,
+          "reasons": [
+            "撅臀，降低髋部"
+          ],
+          "details": {
+            "number": 1,
+            "passed": false,
+            "issues": [
+              "撅臀，降低髋部"
+            ],
+            "min_elbow": 27.9,
+            "duration": 2.0
+          },
+          "exercise": "pushup",
+          "exercise_name": "俯卧撑",
+          "number": 1
+        }
+      },
+      {
+        "t": 6.407,
+        "result": {
+          "passed": true,
+          "reasons": [
+            "动作完成，达到当前设定的幅度、姿态和节奏条件"
+          ],
+          "details": {
+            "number": 2,
+            "passed": true,
+            "issues": [],
+            "min_elbow": 21.8,
+            "duration": 1.74
+          },
+          "exercise": "pushup",
+          "exercise_name": "俯卧撑",
+          "number": 2
+        }
+      },
+      {
+        "t": 9.878,
+        "result": {
+          "passed": false,
+          "reasons": [
+            "撅臀，降低髋部"
+          ],
+          "details": {
+            "number": 3,
+            "passed": false,
+            "issues": [
+              "撅臀，降低髋部"
+            ],
+            "min_elbow": 58.1,
+            "duration": 1.6
+          },
+          "exercise": "pushup",
+          "exercise_name": "俯卧撑",
+          "number": 3
+        }
+      },
+      {
+        "t": 13.081,
+        "result": {
+          "passed": false,
+          "reasons": [
+            "下放不足"
+          ],
+          "details": {
+            "number": 4,
+            "passed": false,
+            "issues": [
+              "下放不足"
+            ],
+            "min_elbow": 114.6,
+            "duration": 1.33
+          },
+          "exercise": "pushup",
+          "exercise_name": "俯卧撑",
+          "number": 4
+        }
+      },
+      {
+        "t": 26.027,
+        "result": {
+          "passed": false,
+          "reasons": [
+            "下放不足",
+            "撅臀，降低髋部"
+          ],
+          "details": {
+            "number": 5,
+            "passed": false,
+            "issues": [
+              "下放不足",
+              "撅臀，降低髋部"
+            ],
+            "min_elbow": 97.0,
+            "duration": 2.54
+          },
+          "exercise": "pushup",
+          "exercise_name": "俯卧撑",
+          "number": 5
+        }
+      },
+      {
+        "t": 46.514,
+        "result": {
+          "passed": false,
+          "reasons": [
+            "下放不足"
+          ],
+          "details": {
+            "number": 6,
+            "passed": false,
+            "issues": [
+              "下放不足"
+            ],
+            "min_elbow": 46.1,
+            "duration": 0.87
+          },
+          "exercise": "pushup",
+          "exercise_name": "俯卧撑",
+          "number": 6
+        }
+      },
+      {
+        "t": 76.611,
+        "result": {
+          "passed": false,
+          "reasons": [
+            "下放不足"
+          ],
+          "details": {
+            "number": 7,
+            "passed": false,
+            "issues": [
+              "下放不足"
+            ],
+            "min_elbow": 115.4,
+            "duration": 2.2
+          },
+          "exercise": "pushup",
+          "exercise_name": "俯卧撑",
+          "number": 7
+        }
+      },
+      {
+        "t": 79.213,
+        "result": {
+          "passed": true,
+          "reasons": [
+            "动作完成，达到当前设定的幅度、姿态和节奏条件"
+          ],
+          "details": {
+            "number": 8,
+            "passed": true,
+            "issues": [],
+            "min_elbow": 58.9,
+            "duration": 1.53
+          },
+          "exercise": "pushup",
+          "exercise_name": "俯卧撑",
+          "number": 8
+        }
+      },
+      {
+        "t": 81.816,
+        "result": {
+          "passed": true,
+          "reasons": [
+            "动作完成，达到当前设定的幅度、姿态和节奏条件"
+          ],
+          "details": {
+            "number": 9,
+            "passed": true,
+            "issues": [],
+            "min_elbow": 80.6,
+            "duration": 1.4
+          },
+          "exercise": "pushup",
+          "exercise_name": "俯卧撑",
+          "number": 9
+        }
+      },
+      {
+        "t": 85.753,
+        "result": {
+          "passed": false,
+          "reasons": [
+            "下放不足"
+          ],
+          "details": {
+            "number": 10,
+            "passed": false,
+            "issues": [
+              "下放不足"
+            ],
+            "min_elbow": 126.3,
+            "duration": 0.8
+          },
+          "exercise": "pushup",
+          "exercise_name": "俯卧撑",
+          "number": 10
+        }
+      },
+      {
+        "t": 86.688,
+        "result": {
+          "passed": false,
+          "reasons": [
+            "下放不足",
+            "动作过快"
+          ],
+          "details": {
+            "number": 11,
+            "passed": false,
+            "issues": [
+              "下放不足",
+              "动作过快"
+            ],
+            "min_elbow": 110.9,
+            "duration": 0.6
+          },
+          "exercise": "pushup",
+          "exercise_name": "俯卧撑",
+          "number": 11
+        }
+      },
+      {
+        "t": 87.288,
+        "result": {
+          "passed": false,
+          "reasons": [
+            "下放不足",
+            "动作过快"
+          ],
+          "details": {
+            "number": 12,
+            "passed": false,
+            "issues": [
+              "下放不足",
+              "动作过快"
+            ],
+            "min_elbow": 138.4,
+            "duration": 0.4
+          },
+          "exercise": "pushup",
+          "exercise_name": "俯卧撑",
+          "number": 12
+        }
+      },
+      {
+        "t": 88.69,
+        "result": {
+          "passed": false,
+          "reasons": [
+            "下放不足"
+          ],
+          "details": {
+            "number": 13,
+            "passed": false,
+            "issues": [
+              "下放不足"
+            ],
+            "min_elbow": 141.6,
+            "duration": 1.33
+          },
+          "exercise": "pushup",
+          "exercise_name": "俯卧撑",
+          "number": 13
+        }
+      },
+      {
+        "t": 90.158,
+        "result": {
+          "passed": false,
+          "reasons": [
+            "下放不足"
+          ],
+          "details": {
+            "number": 14,
+            "passed": false,
+            "issues": [
+              "下放不足"
+            ],
+            "min_elbow": 122.7,
+            "duration": 0.73
+          },
+          "exercise": "pushup",
+          "exercise_name": "俯卧撑",
+          "number": 14
+        }
+      },
+      {
+        "t": 163.765,
+        "result": {
+          "passed": false,
+          "reasons": [
+            "下放不足"
+          ],
+          "details": {
+            "number": 15,
+            "passed": false,
+            "issues": [
+              "下放不足"
+            ],
+            "min_elbow": 73.4,
+            "duration": 2.87
+          },
+          "exercise": "pushup",
+          "exercise_name": "俯卧撑",
+          "number": 15
+        }
+      },
+      {
+        "t": 189.524,
+        "result": {
+          "passed": true,
+          "reasons": [
+            "动作完成，达到当前设定的幅度、姿态和节奏条件"
+          ],
+          "details": {
+            "number": 16,
+            "passed": true,
+            "issues": [],
+            "min_elbow": 25.1,
+            "duration": 2.47
+          },
+          "exercise": "pushup",
+          "exercise_name": "俯卧撑",
+          "number": 16
+        }
+      },
+      {
+        "t": 193.061,
+        "result": {
+          "passed": true,
+          "reasons": [
+            "动作完成，达到当前设定的幅度、姿态和节奏条件"
+          ],
+          "details": {
+            "number": 17,
+            "passed": true,
+            "issues": [],
+            "min_elbow": 30.2,
+            "duration": 2.6
+          },
+          "exercise": "pushup",
+          "exercise_name": "俯卧撑",
+          "number": 17
+        }
+      },
+      {
+        "t": 196.731,
+        "result": {
+          "passed": false,
+          "reasons": [
+            "撅臀，降低髋部"
+          ],
+          "details": {
+            "number": 18,
+            "passed": false,
+            "issues": [
+              "撅臀，降低髋部"
+            ],
+            "min_elbow": 60.6,
+            "duration": 3.6
+          },
+          "exercise": "pushup",
+          "exercise_name": "俯卧撑",
+          "number": 18
+        }
+      }
+    ],
+    "target_changes": 71,
+    "phases": {
+      "unknown:waiting": 1341,
+      "pushup:setup": 751,
+      "pushup:top": 567,
+      "pushup:moving": 566,
+      "shoulder_press:准备": 22,
+      "shoulder_press:底部就位": 8
+    }
+  },
+  {
+    "id": "squat_correction_demo",
+    "frames": 257,
+    "labels": {
+      "unknown": 76,
+      "shoulder_press": 181
+    },
+    "raw_labels": {
+      "shoulder_press": 189,
+      "unknown": 66,
+      "squat": 1,
+      "no_pose": 1
+    },
+    "counts": {
+      "squat": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "pushup": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "shoulder_press": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      }
+    },
+    "events": [],
+    "target_changes": 0,
+    "phases": {
+      "unknown:waiting": 76,
+      "shoulder_press:准备": 181
+    }
+  },
+  {
+    "id": "squat_gym",
+    "frames": 187,
+    "labels": {
+      "unknown": 6,
+      "shoulder_press": 181
+    },
+    "raw_labels": {
+      "shoulder_press": 184,
+      "squat": 2,
+      "unknown": 1
+    },
+    "counts": {
+      "squat": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "pushup": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "shoulder_press": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      }
+    },
+    "events": [],
+    "target_changes": 0,
+    "phases": {
+      "unknown:waiting": 6,
+      "shoulder_press:准备": 181
+    }
+  },
+  {
+    "id": "squat_side",
+    "frames": 280,
+    "labels": {
+      "unknown": 4,
+      "squat": 276
+    },
+    "raw_labels": {
+      "squat": 280
+    },
+    "counts": {
+      "squat": {
+        "total": 3,
+        "passed": 3,
+        "adjust": 0
+      },
+      "pushup": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      },
+      "shoulder_press": {
+        "total": 0,
+        "passed": 0,
+        "adjust": 0
+      }
+    },
+    "events": [
+      {
+        "t": 7.995,
+        "result": {
+          "passed": true,
+          "reasons": [
+            "动作完成，达到当前设定的幅度、姿态和节奏条件"
+          ],
+          "details": {
+            "rep": 1,
+            "passed": true,
+            "reasons": [],
+            "minimum_knee_angle": 45.9,
+            "maximum_torso_lean": 35.9,
+            "duration_seconds": 2.6
+          },
+          "exercise": "squat",
+          "exercise_name": "深蹲",
+          "number": 1
+        }
+      },
+      {
+        "t": 11.858,
+        "result": {
+          "passed": true,
+          "reasons": [
+            "动作完成，达到当前设定的幅度、姿态和节奏条件"
+          ],
+          "details": {
+            "rep": 2,
+            "passed": true,
+            "reasons": [],
+            "minimum_knee_angle": 43.9,
+            "maximum_torso_lean": 34.3,
+            "duration_seconds": 3.06
+          },
+          "exercise": "squat",
+          "exercise_name": "深蹲",
+          "number": 2
+        }
+      },
+      {
+        "t": 15.589,
+        "result": {
+          "passed": true,
+          "reasons": [
+            "动作完成，达到当前设定的幅度、姿态和节奏条件"
+          ],
+          "details": {
+            "rep": 3,
+            "passed": true,
+            "reasons": [],
+            "minimum_knee_angle": 41.8,
+            "maximum_torso_lean": 35.1,
+            "duration_seconds": 3.06
+          },
+          "exercise": "squat",
+          "exercise_name": "深蹲",
+          "number": 3
+        }
+      }
+    ],
+    "target_changes": 0,
+    "phases": {
+      "unknown:waiting": 4,
+      "squat:waiting": 67,
+      "squat:standing": 39,
+      "squat:moving": 27,
+      "squat:bottom": 92,
+      "squat:rising": 51
+    }
+  }
+]

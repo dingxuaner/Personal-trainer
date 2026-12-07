@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S100 深蹲训练助手</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,"Microsoft YaHei",sans-serif;background:#10171d;color:#e8eff5}
+body{margin:0}main{max-width:1280px;margin:auto;padding:24px}header{display:flex;align-items:center;justify-content:space-between;gap:15px}h1{font-size:25px;margin:0 0 8px}.muted{color:#a2b3bf;font-size:14px;line-height:1.7}button{background:#254b42;border:1px solid #478572;color:#e4fff5;padding:11px 18px;border-radius:8px;cursor:pointer;white-space:nowrap}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}.card{background:#1b2932;padding:14px;border-radius:10px}.number{font-size:30px;font-weight:700;margin-top:4px}img{display:block;width:100%;background:#000;border-radius:12px;min-height:180px}.feedback{background:#203b35;color:#bcf6df;padding:16px;border-radius:10px;margin:14px 0;font-size:19px}.feedback.warn{background:#483a24;color:#ffdda2}.details{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:22px}li{margin:7px 0;line-height:1.65}h2{font-size:18px}#connection{margin:10px 0}#angles{font-size:14px;color:#a2b3bf}#rules{line-height:1.7;color:#a2b3bf;font-size:14px}@media(max-width:700px){main{padding:14px}.cards{grid-template-columns:1fr 1fr}.details{grid-template-columns:1fr}header{align-items:flex-start}.feedback{font-size:17px}}
+</style>
+<main>
+<header><div><h1>深蹲训练助手</h1><div class="muted">S100 实时骨架分析 · 侧面视角</div></div><div><button id="reselect">重新选择训练者</button> <button id="reset">重置本轮计数</button></div></header>
+<div class="cards"><div class="card">已完成<div class="number" id="total">0</div></div><div class="card">达到设定条件<div class="number" id="passed">0</div></div><div class="card">待调整<div class="number" id="adjust">0</div></div><div class="card">实时帧率<div class="number" id="fps">—</div></div></div>
+<div id="connection" class="muted">正在连接 S100……</div>
+<img id="video" src="/stream.mjpg" alt="摄像头实时骨架画面">
+<div id="feedback" class="feedback">先侧身站直，让全身完整入镜</div>
+<div id="angles">等待关键点……</div>
+<div class="details"><section><h2>怎样开始</h2><ol><li>训练者侧面对着摄像头，首次锁定前请让其他人尽量离开训练区域。</li><li>让肩、髋、膝、脚踝完整入镜，摄像头保持水平。</li><li>等绿色 TRAINER 框出现，再站直片刻后开始下蹲。</li><li>回到站直姿态并保持片刻，才会结算一次。其他人路过不参与分析。</li></ol><p id="rules"></p><p class="muted">低置信度检测自动略过。目标长时间丢失后不会自动换人，请点击“重新选择训练者”；重新选择保留计数，换人训练时也可重置计数。</p><p class="muted">当前按设定角度评估下蹲幅度和躯干倾斜；膝盖内扣、脚跟离地和脊柱曲度不在本版判断范围内。</p></section><section><h2>最近完成的动作</h2><ul id="history"><li class="muted">完成一次动作后显示记录</li></ul></section></div>
+</main>
+<script>
+const $=id=>document.getElementById(id);let busy=false,misses=0;
+async function update(){if(busy)return;busy=true;try{const r=await fetch('/api/status',{cache:'no-store'});if(!r.ok)throw Error();const s=await r.json();misses=0;
+for(const key of ['total','passed','adjust'])$(key).textContent=s[key]??0;$('fps').textContent=s.fps??'—';
+$('connection').textContent=s.error?'服务异常：'+s.error:s.ready?`已连接 · ${s.width} × ${s.height} · 检测候选 ${s.people} · 略过 ${s.ignored_detections??0} · ${s.target_confidence!=null?'训练者置信度 '+s.target_confidence.toFixed(2):s.target_feedback??'等待训练者'}`:'正在初始化摄像头……';
+$('feedback').textContent=s.error||s.feedback;$('feedback').classList.toggle('warn',!s.tracking);
+$('angles').textContent=s.knee_angle!=null?`膝关节夹角 ${s.knee_angle}° · 躯干与竖直方向夹角 ${s.torso_lean}° · ${s.side==='left'?'左侧':'右侧'}关键点`:'等待完整、清晰的侧面关键点';
+const list=$('history');if(s.history?.length){list.replaceChildren();for(const h of [...s.history].reverse()){const li=document.createElement('li');li.textContent=`第 ${h.rep} 次 · ${h.passed?'达到设定条件':h.reasons.join('；')} · 最小膝角 ${h.minimum_knee_angle}° · ${h.duration_seconds}s`;list.append(li);}}
+else list.innerHTML='<li class="muted">完成一次动作后显示记录</li>';
+if(s.ready&&$('video').naturalWidth===0)$('video').src='/stream.mjpg?t='+Date.now();
+}catch(e){misses++;$('connection').textContent='连接中断，请检查 S100 终端中的程序是否运行';$('feedback').textContent='等待恢复连接……';$('feedback').classList.add('warn');}finally{busy=false}}
+$('reset').onclick=async()=>{await fetch('/api/reset',{method:'POST'});setTimeout(update,250)};
+$('reselect').onclick=async()=>{await fetch('/api/reselect',{method:'POST'});setTimeout(update,250)};
+fetch('/api/config').then(r=>r.json()).then(c=>{$('rules').textContent=`当前设定：人物置信度 ≥ ${c.person_confidence}，站直膝角 ≥ ${c.stand_knee_angle}°，目标下蹲膝角 ≤ ${c.target_knee_angle}°，躯干倾斜上限 ${c.max_torso_lean}°。这些是可调整的演示条件，需要结合实际训练要求校准。`});
+setInterval(update,500);update();
+</script>
+</html>

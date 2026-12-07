@@ -1,0 +1,523 @@
+{
+  "tag": "baseline",
+  "method": "Manually inspected public clips. Counts are visible complete cycles; source demonstrations are not professional medical ground truth. Initial/end incomplete cycles are excluded where stated. Used for regression/tuning, not an independent accuracy estimate.",
+  "cases": [
+    {
+      "id": "press_front_upright",
+      "video": "press_front_upright",
+      "exercise": "shoulder_press",
+      "expected_count": 3,
+      "note": "3 complete bottom-top-bottom cycles after initial overhead partial; source rotated 90 degrees clockwise for upright gravity.",
+      "predicted_count": 0,
+      "counts": {
+        "squat": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        },
+        "pushup": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        },
+        "shoulder_press": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        }
+      },
+      "wrong_exercise_reps": 0,
+      "count_matches": false,
+      "frame_labels": {
+        "unknown": 4,
+        "shoulder_press": 116
+      },
+      "events": [],
+      "last_feedback": "请调整姿态，等待明确动作"
+    },
+    {
+      "id": "press_halfbody",
+      "video": "press_halfbody",
+      "exercise": "shoulder_press",
+      "expected_count": 3,
+      "note": "Derived waist crop of the same front source; correlated robustness case, not another independent subject.",
+      "predicted_count": 0,
+      "counts": {
+        "squat": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        },
+        "pushup": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        },
+        "shoulder_press": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        }
+      },
+      "wrong_exercise_reps": 0,
+      "count_matches": false,
+      "frame_labels": {
+        "unknown": 120
+      },
+      "events": [],
+      "last_feedback": "请调整姿态，等待明确动作"
+    },
+    {
+      "id": "press_back_upright",
+      "video": "press_back_upright",
+      "exercise": "shoulder_press",
+      "expected_count": 3,
+      "note": "3 visible cycles; first begins almost immediately and may be missed while acquiring the initial ready position. Back view is outside the preferred front-view setup.",
+      "predicted_count": 2,
+      "counts": {
+        "squat": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        },
+        "pushup": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        },
+        "shoulder_press": {
+          "total": 2,
+          "passed": 0,
+          "adjust": 2
+        }
+      },
+      "wrong_exercise_reps": 0,
+      "count_matches": false,
+      "frame_labels": {
+        "unknown": 4,
+        "shoulder_press": 100
+      },
+      "events": [
+        {
+          "passed": false,
+          "reasons": [
+            "推起过快，尝试平稳发力"
+          ],
+          "details": {
+            "rep": 1,
+            "duration_s": 1.27,
+            "up_s": 0.2,
+            "down_s": 0.33,
+            "left_rom_deg": 80.1,
+            "right_rom_deg": 89.2,
+            "max_difference_deg": 12.8,
+            "issue_codes": [
+              "fast_up"
+            ],
+            "feedback": [
+              "推起过快，尝试平稳发力"
+            ],
+            "within_demo_rules": false
+          },
+          "exercise": "shoulder_press",
+          "exercise_name": "推肩",
+          "number": 1
+        },
+        {
+          "passed": false,
+          "reasons": [
+            "推起过快，尝试平稳发力"
+          ],
+          "details": {
+            "rep": 2,
+            "duration_s": 1.33,
+            "up_s": 0.2,
+            "down_s": 0.4,
+            "left_rom_deg": 78.8,
+            "right_rom_deg": 92.8,
+            "max_difference_deg": 18.5,
+            "issue_codes": [
+              "fast_up"
+            ],
+            "feedback": [
+              "推起过快，尝试平稳发力"
+            ],
+            "within_demo_rules": false
+          },
+          "exercise": "shoulder_press",
+          "exercise_name": "推肩",
+          "number": 2
+        }
+      ],
+      "last_feedback": "请调整姿态，等待明确动作"
+    },
+    {
+      "id": "squat_side",
+      "video": "squat_side",
+      "exercise": "squat",
+      "expected_count": 4,
+      "note": "Four complete standing-down-standing cycles; fifth squat at the end does not return to standing before the clip ends.",
+      "predicted_count": 3,
+      "counts": {
+        "squat": {
+          "total": 3,
+          "passed": 3,
+          "adjust": 0
+        },
+        "pushup": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        },
+        "shoulder_press": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        }
+      },
+      "wrong_exercise_reps": 0,
+      "count_matches": false,
+      "frame_labels": {
+        "unknown": 4,
+        "squat": 276
+      },
+      "events": [
+        {
+          "passed": true,
+          "reasons": [
+            "动作完成，达到当前设定的幅度、姿态和节奏条件"
+          ],
+          "details": {
+            "rep": 1,
+            "passed": true,
+            "reasons": [],
+            "minimum_knee_angle": 45.9,
+            "maximum_torso_lean": 35.9,
+            "duration_seconds": 2.6
+          },
+          "exercise": "squat",
+          "exercise_name": "深蹲",
+          "number": 1
+        },
+        {
+          "passed": true,
+          "reasons": [
+            "动作完成，达到当前设定的幅度、姿态和节奏条件"
+          ],
+          "details": {
+            "rep": 2,
+            "passed": true,
+            "reasons": [],
+            "minimum_knee_angle": 43.9,
+            "maximum_torso_lean": 34.3,
+            "duration_seconds": 3.06
+          },
+          "exercise": "squat",
+          "exercise_name": "深蹲",
+          "number": 2
+        },
+        {
+          "passed": true,
+          "reasons": [
+            "动作完成，达到当前设定的幅度、姿态和节奏条件"
+          ],
+          "details": {
+            "rep": 3,
+            "passed": true,
+            "reasons": [],
+            "minimum_knee_angle": 41.8,
+            "maximum_torso_lean": 35.1,
+            "duration_seconds": 3.06
+          },
+          "exercise": "squat",
+          "exercise_name": "深蹲",
+          "number": 3
+        }
+      ],
+      "last_feedback": "已达到目标幅度，请平稳起身"
+    },
+    {
+      "id": "pushup_basic",
+      "video": "pushup_side",
+      "start": 41.3,
+      "end": 47.5,
+      "exercise": "pushup",
+      "expected_count": 2,
+      "note": "Side-view tutorial sequence, 2 complete top-bottom-top cycles. Form appears conventional; one low position has unstable inferred joints.",
+      "predicted_count": 1,
+      "counts": {
+        "squat": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        },
+        "pushup": {
+          "total": 1,
+          "passed": 0,
+          "adjust": 1
+        },
+        "shoulder_press": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        }
+      },
+      "wrong_exercise_reps": 0,
+      "count_matches": false,
+      "frame_labels": {
+        "unknown": 4,
+        "pushup": 89
+      },
+      "events": [
+        {
+          "passed": false,
+          "reasons": [
+            "下放不足"
+          ],
+          "details": {
+            "number": 1,
+            "passed": false,
+            "issues": [
+              "下放不足"
+            ],
+            "min_elbow": 46.1,
+            "duration": 0.87
+          },
+          "exercise": "pushup",
+          "exercise_name": "俯卧撑",
+          "number": 1
+        }
+      ],
+      "last_feedback": "保持身体成直线，开始下放"
+    },
+    {
+      "id": "pushup_shallow",
+      "video": "pushup_side",
+      "start": 132.0,
+      "end": 141.0,
+      "exercise": "pushup",
+      "expected_count": 0,
+      "note": "Source explicitly marks limited-ROM attempts with red X. No confirmed straight-arm starting/return endpoints. Expected reject and give a setup/incomplete cue rather than count full reps.",
+      "predicted_count": 0,
+      "counts": {
+        "squat": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        },
+        "pushup": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        },
+        "shoulder_press": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        }
+      },
+      "wrong_exercise_reps": 0,
+      "count_matches": true,
+      "frame_labels": {
+        "unknown": 4,
+        "pushup": 130
+      },
+      "events": [],
+      "last_feedback": "最高置信度人物关键点不可用或人物置信度不足，暂停分析"
+    },
+    {
+      "id": "situp_negative",
+      "video": "negative_situp",
+      "exercise": "none",
+      "expected_count": 0,
+      "note": "Unsupported sit-up exercise must not add squat/pushup/press reps.",
+      "predicted_count": 0,
+      "counts": {
+        "squat": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        },
+        "pushup": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        },
+        "shoulder_press": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        }
+      },
+      "wrong_exercise_reps": 0,
+      "count_matches": true,
+      "frame_labels": {
+        "unknown": 325,
+        "pushup": 112,
+        "shoulder_press": 36
+      },
+      "events": [],
+      "last_feedback": "正在确认深蹲姿态"
+    },
+    {
+      "id": "walk_negative",
+      "video": "negative_walk",
+      "exercise": "none",
+      "expected_count": 0,
+      "note": "Unsupported walking must not add exercise reps.",
+      "predicted_count": 1,
+      "counts": {
+        "squat": {
+          "total": 1,
+          "passed": 0,
+          "adjust": 1
+        },
+        "pushup": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        },
+        "shoulder_press": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        }
+      },
+      "wrong_exercise_reps": 0,
+      "count_matches": false,
+      "frame_labels": {
+        "unknown": 4,
+        "squat": 271
+      },
+      "events": [
+        {
+          "passed": false,
+          "reasons": [
+            "下蹲幅度未达到设定条件"
+          ],
+          "details": {
+            "rep": 1,
+            "passed": false,
+            "reasons": [
+              "下蹲幅度未达到设定条件"
+            ],
+            "minimum_knee_angle": 135.5,
+            "maximum_torso_lean": 14.7,
+            "duration_seconds": 2.13
+          },
+          "exercise": "squat",
+          "exercise_name": "深蹲",
+          "number": 1
+        }
+      ],
+      "last_feedback": "保持侧身，准备下蹲"
+    },
+    {
+      "id": "curl_negative",
+      "video": "negative_curl_demo",
+      "exercise": "none",
+      "expected_count": 0,
+      "note": "Unsupported biceps curls, including lean/sway, must not add exercise reps.",
+      "predicted_count": 2,
+      "counts": {
+        "squat": {
+          "total": 2,
+          "passed": 0,
+          "adjust": 2
+        },
+        "pushup": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        },
+        "shoulder_press": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        }
+      },
+      "wrong_exercise_reps": 0,
+      "count_matches": false,
+      "frame_labels": {
+        "unknown": 4,
+        "squat": 335
+      },
+      "events": [
+        {
+          "passed": false,
+          "reasons": [
+            "下蹲幅度未达到设定条件"
+          ],
+          "details": {
+            "rep": 1,
+            "passed": false,
+            "reasons": [
+              "下蹲幅度未达到设定条件"
+            ],
+            "minimum_knee_angle": 138.7,
+            "maximum_torso_lean": 31.9,
+            "duration_seconds": 2.4
+          },
+          "exercise": "squat",
+          "exercise_name": "深蹲",
+          "number": 1
+        },
+        {
+          "passed": false,
+          "reasons": [
+            "下蹲幅度未达到设定条件"
+          ],
+          "details": {
+            "rep": 2,
+            "passed": false,
+            "reasons": [
+              "下蹲幅度未达到设定条件"
+            ],
+            "minimum_knee_angle": 135.3,
+            "maximum_torso_lean": 31.6,
+            "duration_seconds": 1.87
+          },
+          "exercise": "squat",
+          "exercise_name": "深蹲",
+          "number": 2
+        }
+      ],
+      "last_feedback": "保持侧身，准备下蹲"
+    },
+    {
+      "id": "plank_negative",
+      "video": "plank_form_demo",
+      "exercise": "none",
+      "expected_count": 0,
+      "note": "Static forearm plank with sag/pike demonstrations; must not count pushups. This app does not claim to grade plank form.",
+      "predicted_count": 0,
+      "counts": {
+        "squat": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        },
+        "pushup": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        },
+        "shoulder_press": {
+          "total": 0,
+          "passed": 0,
+          "adjust": 0
+        }
+      },
+      "wrong_exercise_reps": 0,
+      "count_matches": true,
+      "frame_labels": {
+        "unknown": 4,
+        "pushup": 226
+      },
+      "events": [],
+      "last_feedback": "请伸直手臂，保持上撑姿势"
+    }
+  ],
+  "count_cases_matched": 3,
+  "count_cases_total": 10
+}

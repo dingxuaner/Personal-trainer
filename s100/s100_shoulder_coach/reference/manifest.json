@@ -1,0 +1,22 @@
+{
+  "upstream": "https://github.com/Moftyexe/pose-estimation-exercise-tracker",
+  "retrieved_utc": "2026-12-05T13:17:13.522993+00:00",
+  "purpose": "Reference only; application does not import or execute upstream code.",
+  "files": [
+    {
+      "file": "reference\\pose-estimation-exercise-tracker\\README.md",
+      "source": "https://gcore.jsdelivr.net/gh/Moftyexe/pose-estimation-exercise-tracker@main/README.md",
+      "sha256": "ab8212103bc7c6e3d07745e8b721c47686c473238fd92b280386a1fee2c27db9"
+    },
+    {
+      "file": "reference\\pose-estimation-exercise-tracker\\LICENSE",
+      "source": "https://gcore.jsdelivr.net/gh/Moftyexe/pose-estimation-exercise-tracker@main/LICENSE",
+      "sha256": "6e1ed4000ead566fc08a394bd2cdd8ceb03efe33b88ff71b0eea772b28569405"
+    },
+    {
+      "file": "reference\\pose-estimation-exercise-tracker\\main.py",
+      "source": "https://gcore.jsdelivr.net/gh/Moftyexe/pose-estimation-exercise-tracker@main/main.py",
+      "sha256": "f6a50db64a90fa1625eea36391f873c2ed594fae21eb477cceaa730b23df6a4a"
+    }
+  ]
+}
