@@ -421,8 +421,6 @@ class Handler(BaseHTTPRequestHandler):
                          "/jump-report/128.jpg", "/jump-report/140.jpg"):
             mime = "text/javascript; charset=utf-8" if self.path.endswith(".js") else "image/jpeg"
             return self.reply(200,(ROOT/self.path[1:]).read_bytes(),mime)
-        if self.path == "/starfield.png":
-            return self.reply(200,(ROOT/"starfield.png").read_bytes(),"image/png")
         self.send_error(404)
 
     def do_POST(self):
